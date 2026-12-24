@@ -1,0 +1,12 @@
+# 本机游戏存档与解锁进度：属于个人数据，不要上传
+data/
+
+# 依赖与临时文件
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地预览 / 测试快照（不属于插件运行内容）
+.preview/
+*.tmp

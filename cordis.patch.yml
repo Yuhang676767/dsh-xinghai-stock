@@ -1,0 +1,4 @@
+# dsh-xinghai-stock bundle patch: 把“星海股市”插入当前 profile 的 layer stack。
+- insert:
+    - id: dsh-xinghai-stock
+      name: 'dsh-xinghai-stock'
