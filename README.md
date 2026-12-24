@@ -193,7 +193,7 @@ dsh-xinghai-stock/
 2. 在仓库页面点 `uploading an existing file`；把已打包好的干净文件夹 `dsh-xinghai-stock-github/` 里的内容拖进去（不要拖 `data/`），写一句提交说明，点 `Commit changes`。
 3. 以后想更新，可以用 GitHub Desktop（图形界面，不用敲命令），或再上传修改过的文件。
 
-**同学怎么装**：朋友需要先安装 DeepSeek Harness，然后在你的 GitHub 仓库点 `Code` → `Download ZIP`，解压出仓库文件夹（名字类似 `dsh-xinghai-stock-main`，改成 `dsh-xinghai-stock` 也可以）；在 DSH 里把它作为本地 bundle 安装、启用，再刷新一次 DSH 页面。没有 DSH 的话，单靠仓库还不能直接玩，需要另外打包成独立网页或桌面程序。
+**朋友怎么装**：需要先安装 DeepSeek Harness，然后在你的 GitHub 仓库点 `Code` → `Download ZIP`，解压出仓库文件夹（名字类似 `dsh-xinghai-stock-main`，改成 `dsh-xinghai-stock` 也可以）；在 DSH 里把它作为本地 bundle 安装、启用，再刷新一次 DSH 页面。没有 DSH 的话，单靠仓库还不能直接玩，需要另外打包成独立网页或桌面程序。
 
 开发时可单独运行引擎测试：
 
